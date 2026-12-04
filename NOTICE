@@ -1,0 +1,42 @@
+# 第三方内容声明
+
+本仓库的代码（`scripts/`、`*.bat`、`*.py`）采用 MIT 许可。  
+`rules/` 目录下的检测规则**不是**本项目原创，版权归各上游项目所有。
+
+## 规则来源
+
+### 1. Emerging Threats Open
+
+- 站点：<https://rules.emergingthreats.net/>
+- 涉及文件（合并前的原始文件名）：`emerging-mobile_malware.rules`、`emerging-malware.rules`、
+  `emerging-phishing.rules`、`emerging-dns.rules`、`emerging-ja3.rules`、`emerging-user_agents.rules`
+- 用途：移动端恶意样本、木马家族、钓鱼、DNS 情报、TLS 指纹
+
+ET Open 规则免费提供公开使用，具体条款以 Proofpoint / Emerging Threats 官方许可为准。
+本项目仅做下载、合并与格式修正，未修改规则语义。
+
+### 2. al0ne/suricata-rules
+
+- 仓库：<https://github.com/al0ne/suricata-rules>
+- 涉及内容：CVE 利用、CobaltStrike、DNS 隧道、挖矿池、Webshell 等社区规则
+- 许可：遵循原仓库声明
+
+### 3. ptresearch/AttackDetection
+
+- 仓库：<https://github.com/ptresearch/AttackDetection>
+- 涉及内容：定向攻击检测规则
+- 许可：遵循原仓库声明
+
+## 合并产物
+
+`rules/mobile-all.rules` 是上述来源的合并结果，共 24,308 条。
+合并过程只做三件事：去掉注释与空行、保留合法规则行、修正因下载截断导致的残缺规则。
+
+如需在商业场景使用，请自行核对各上游的最新许可条款。
+
+## 未包含的第三方软件
+
+仓库**不包含** Suricata 安装包与 Npcap 安装包：
+
+- Suricata 采用 GPLv2，请从 <https://suricata.io/download/> 获取
+- Npcap 的免费版本**不允许再分发**，请从 <https://npcap.com/> 自行下载安装
