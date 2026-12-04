@@ -12,6 +12,8 @@
 ![version](https://img.shields.io/badge/version-1.1.0-2dd4bf)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
+### [⬇ 下载 LuBanJian-1.1.0.exe（50 MB，免安装）](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
+
 ![大屏](docs/images/dashboard.png)
 
 ---
@@ -89,7 +91,7 @@
 
 **环境**：Windows 10 / 11 x64，管理员权限，约 100 MB 磁盘。不需要联网，不需要 Python。
 
-1. 下载 `LuBanJian-1.1.0.exe`，双击
+1. 下载 [`LuBanJian-1.1.0.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)（50 MB，单文件），双击
 2. 点「① 一键安装环境」——Npcap 和 Suricata 已内置，全程自动，约 2–4 分钟
 3. 打开「设置 → 网络和 Internet → 移动热点」，开关打开
 4. 手机连上这个热点
