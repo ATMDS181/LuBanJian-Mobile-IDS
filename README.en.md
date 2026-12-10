@@ -13,6 +13,8 @@ No app on the phone. No root, no jailbreak, no configuration profile.
 
 ### [⬇ Download LuBanJian-1.1.0.exe (50 MB, portable)](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
 
+Promo article: [WeChat article v1.1.0 (HTML)](articles/公众号文章-v1.1.0.html) &nbsp;·&nbsp; Manual: [docs/使用手册.md](docs/使用手册.md)
+
 ![Dashboard](docs/images/dashboard.png)
 
 ---
