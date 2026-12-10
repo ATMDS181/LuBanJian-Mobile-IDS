@@ -14,6 +14,8 @@
 
 ### [⬇ 下载 LuBanJian-1.1.0.exe（50 MB，免安装）](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
 
+推广文：[公众号文章 v1.1.0（HTML，图文可一键复制）](articles/公众号文章-v1.1.0.html) &nbsp;·&nbsp; 使用手册：[docs/使用手册.md](docs/使用手册.md)
+
 ![大屏](docs/images/dashboard.png)
 
 ---
