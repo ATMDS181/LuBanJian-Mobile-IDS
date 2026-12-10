@@ -1,5 +1,7 @@
 # LuBanJian — Mobile Threat Flow Monitor
 
+![logo](docs/images/logo.png)
+
 **v1.1.0** · See it first, then judge.
 
 The first mobile-side IDS that turns an ordinary Windows laptop into a traffic observation post. Connect a phone to its hotspot and within thirty seconds you see every domain each device touches — and which malware family it ran into.
