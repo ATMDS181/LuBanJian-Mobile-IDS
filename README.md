@@ -2,7 +2,7 @@
 
 ![logo](docs/images/logo.png)
 
-**LuBanJian Mobile IDS** &nbsp;·&nbsp; v1.1.0 &nbsp;·&nbsp; 看见，才谈得上判断
+**LuBanJian Mobile IDS** &nbsp;·&nbsp; v2.1.0 &nbsp;·&nbsp; 看见，才谈得上判断
 
 首款把一台普通 Windows 笔记本变成移动端流量监测站的系统。手机连上它的热点，半分钟后，每台设备在访问什么域名、撞上了哪个家族的木马，全部摊在屏幕上。
 
@@ -11,12 +11,12 @@
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4)
 ![rules](https://img.shields.io/badge/rules-24%2C308-blue)
 ![families](https://img.shields.io/badge/families-3%2C800%2B-8b5cf6)
-![version](https://img.shields.io/badge/version-1.1.0-2dd4bf)
+![version](https://img.shields.io/badge/version-2.1.0-2dd4bf)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-### [⬇ 下载 LuBanJian-1.1.0.exe（50 MB，免安装）](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
+### [⬇ 下载 LuBanJian-2.1.0.exe（50 MB，免安装）](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
 
-推广文：[公众号文章 v1.1.0（HTML，图文可一键复制）](articles/公众号文章-v1.1.0.html) &nbsp;·&nbsp; 使用手册：[docs/使用手册.md](docs/使用手册.md)
+推广文：[公众号文章 v2.1.0（HTML，图文可一键复制）](articles/公众号文章-v2.1.0.html) &nbsp;·&nbsp; 使用手册：[docs/使用手册.md](docs/使用手册.md)
 
 ![大屏](docs/images/dashboard.png)
 
@@ -95,7 +95,7 @@
 
 **环境**：Windows 10 / 11 x64，管理员权限，约 100 MB 磁盘。不需要联网，不需要 Python。
 
-1. 下载 [`LuBanJian-1.1.0.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)（50 MB，单文件），双击
+1. 下载 [`LuBanJian-2.1.0.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)（50 MB，单文件），双击
 2. 点「① 一键安装环境」——Npcap 和 Suricata 已内置，全程自动，约 2–4 分钟
 3. 打开「设置 → 网络和 Internet → 移动热点」，开关打开
 4. 手机连上这个热点
@@ -156,6 +156,11 @@ ET DNS Query to a *.top domain - likely to be malicious
 **装完提示找不到网卡？** 确认电脑拿到的是 `192.168.137.1`。不是的话说明热点没开，或者用的是别的共享方式。
 
 ## 版本记录
+
+**v2.1.0**
+- 全新品牌图标：剑盾雷达标识，应用窗口与 exe 均已更换
+- 新增公众号封面与推广素材
+- 规则库维持 24,308 条，家族识别持续优化
 
 **v1.1.0**
 - 大屏内置进主程序，不再依赖 Python 环境
