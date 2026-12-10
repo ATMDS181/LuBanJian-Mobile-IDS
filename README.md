@@ -1,5 +1,7 @@
 # 鲁班剑 · 移动端恶意流量监测系统
 
+![logo](docs/images/logo.png)
+
 **LuBanJian Mobile IDS** &nbsp;·&nbsp; v1.1.0 &nbsp;·&nbsp; 看见，才谈得上判断
 
 首款把一台普通 Windows 笔记本变成移动端流量监测站的系统。手机连上它的热点，半分钟后，每台设备在访问什么域名、撞上了哪个家族的木马，全部摊在屏幕上。
