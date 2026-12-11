@@ -2,7 +2,7 @@
 
 ![logo](docs/images/logo.png)
 
-**LuBanJian Mobile IDS** &nbsp;·&nbsp; v4.1.0 &nbsp;·&nbsp; 看见，才谈得上判断
+**LuBanJian Mobile IDS** &nbsp;·&nbsp; v4.1.1 &nbsp;·&nbsp; 看见，才谈得上判断
 
 首款把一台普通 Windows 笔记本变成移动端流量监测站的系统。手机连上它的热点，半分钟后，每台设备在访问什么域名、撞上了哪个家族的木马，全部摊在屏幕上。
 
@@ -11,10 +11,10 @@
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4)
 ![rules](https://img.shields.io/badge/rules-24%2C308-blue)
 ![families](https://img.shields.io/badge/families-3%2C800%2B-8b5cf6)
-![version](https://img.shields.io/badge/version-4.1.0-2dd4bf)
+![version](https://img.shields.io/badge/version-4.1.1-2dd4bf)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
-### [⬇ 下载 LuBanJian-4.1.0.exe（50 MB，免安装）](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
+### [⬇ 下载 LuBanJian-4.1.1.exe（50 MB，免安装）](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
 
 
 ![大屏](docs/images/dashboard.png)
@@ -94,7 +94,7 @@
 
 **环境**：Windows 10 / 11 x64，管理员权限，约 100 MB 磁盘。不需要联网，不需要 Python。
 
-1. 下载 [`LuBanJian-4.1.0.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)（50 MB，单文件），双击
+1. 下载 [`LuBanJian-4.1.1.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)（50 MB，单文件），双击
 2. 点「① 一键安装环境」——Npcap 和 Suricata 已内置，全程自动，约 2–4 分钟
 3. 打开「设置 → 网络和 Internet → 移动热点」，开关打开
 4. 手机连上这个热点
@@ -155,6 +155,11 @@ ET DNS Query to a *.top domain - likely to be malicious
 **装完提示找不到网卡？** 确认电脑拿到的是 `192.168.137.1`。不是的话说明热点没开，或者用的是别的共享方式。
 
 ## 版本记录
+
+**v4.1.1**
+- 修复抓包接口错误：Suricata -i 参数改用网卡名而非 IP 地址
+- 自动查找热点网卡 GUID，兜底用 -i any 抓全部流量
+- 规则库 24,308 条，家族识别 3,800+
 
 **v4.1.0**
 - 新增「一键开启热点」按钮：WiFi 名 00000 / 密码 12345678
