@@ -14,6 +14,7 @@
   .btn.primary { background:#0f766e; border-color:#0f766e; color:#fff; }
   .btn.primary.ok { background:#15803d; border-color:#15803d; }
   .spacer { flex:1; }
+  .zoomctl { font-size:13px; color:#555; min-width:42px; text-align:center; user-select:none; }
   .wrap { max-width:720px; margin:24px auto 60px; background:#fff; padding:44px 46px 52px; box-shadow:0 1px 4px rgba(0,0,0,.06); border-radius:3px; }
   .titlebox { border-bottom:1px dashed #d8dedf; padding-bottom:22px; margin-bottom:28px; }
   .titletext { font-size:23px; font-weight:bold; line-height:1.55; color:#111; margin:0 0 10px; letter-spacing:.5px; }
@@ -30,6 +31,9 @@
   <h1>公众号推广文案</h1>
   <span class="meta" id="stat">…</span>
   <span class="spacer"></span>
+  <span class="zoomctl" id="zoomLabel">100%</span>
+  <button class="btn" id="zoomOut" title="缩小">−</button>
+  <button class="btn" id="zoomIn" title="放大">+</button>
   <button class="btn" id="helpBtn">使用说明</button>
   <button class="btn" id="titleBtn">只复制标题</button>
   <button class="btn primary" id="copyBtn">一键复制全文</button>
@@ -352,6 +356,19 @@ function flash(btn, msg) {
   btn.classList.add('ok');
   setTimeout(() => { btn.textContent = old; btn.classList.remove('ok'); }, 2200);
 }
+
+// ---- 缩放 ----
+const wrap = document.querySelector('.wrap');
+const zoomLabel = document.getElementById('zoomLabel');
+let zoom = parseFloat(localStorage.getItem('lbj_zoom')) || 1;
+function applyZoom() {
+  wrap.style.zoom = zoom;
+  zoomLabel.textContent = Math.round(zoom * 100) + '%';
+  localStorage.setItem('lbj_zoom', zoom);
+}
+applyZoom();
+document.getElementById('zoomIn').onclick = () => { if (zoom < 2) { zoom = Math.min(zoom + 0.1, 2); applyZoom(); } };
+document.getElementById('zoomOut').onclick = () => { if (zoom > 0.6) { zoom = Math.max(zoom - 0.1, 0.6); applyZoom(); } };
 </script>
 </body>
 </html>
