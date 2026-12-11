@@ -11,11 +11,11 @@ No app on the phone. No root, no jailbreak, no configuration profile.
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4)
 ![rules](https://img.shields.io/badge/rules-24%2C308-blue)
 ![families](https://img.shields.io/badge/families-3%2C800%2B-8b5cf6)
-![version](https://img.shields.io/badge/version-3.1.0-2dd4bf)
+![version](https://img.shields.io/badge/version-4.1.0-2dd4bf)
 
-### [⬇ Download LuBanJian-3.1.0.exe (50 MB, portable)](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
+### [⬇ Download LuBanJian-4.1.0.exe (50 MB, portable)](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest)
 
-Promo article: [WeChat article v3.1.0 (HTML)](articles/公众号文章-v3.1.0.html) &nbsp;·&nbsp; Manual: [docs/使用手册.md](docs/使用手册.md)
+Promo article: [WeChat article v4.1.0 (HTML)](articles/公众号文章-v4.1.0.html) &nbsp;·&nbsp; Manual: [docs/使用手册.md](docs/使用手册.md)
 
 ![Dashboard](docs/images/dashboard.png)
 
@@ -61,7 +61,7 @@ C2 and beaconing (9,182) · credential and data theft (5,991) · phishing (3,004
 
 Windows 10 / 11 x64, administrator rights, ~100 MB disk. No internet needed, no Python needed.
 
-1. Download [`LuBanJian-3.1.0.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest) (50 MB, single file) and run it
+1. Download [`LuBanJian-4.1.0.exe`](https://github.com/ATMDS181/LuBanJian-Mobile-IDS/releases/latest) (50 MB, single file) and run it
 2. Click **Install environment** — Npcap and Suricata are bundled, fully automatic, 2–4 minutes
 3. Turn on **Mobile hotspot** in Windows settings
 4. Join the hotspot from the phone
